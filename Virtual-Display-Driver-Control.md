@@ -27,7 +27,9 @@ You can change the name of the monitor to make it easier to know which one is wh
 
 Once you've added a resolution, you will see this. Anything with a `*` before it is a pending change and will NOT persist to your config. If you want it to persist, press "save". If you want to clear all your pending changes, click "clear". Click the red "-" button next to refresh rate or resolution in order to delete the respective row. At the bottom of the refresh rate dropdown menu, you can add a new refresh rate in the box and clicking the "+" button.
 
-Whenever you change resolution or refresh rates, it WILL NOT be reflected in Windows yet. To do that, you need to head to the main settings window and disable and re-enable the monitor. If this is the first time setting it up, you only need to enable the monitor.
+Whenever you change resolution or refresh rates, it WILL NOT be immediately reflected in Windows yet. To do that, you need to head to the main settings window and disable and re-enable the monitor. If this is the first time setting it up, you only need to enable the monitor.
+
+If you delete all refresh rates and resolutions, your monitor has nothing to display anymore and will disconnect.
 
 ![image](https://github.com/MolotovCherry/virtual-display-rs/assets/13651622/f2532b0b-54e6-498f-9996-643e3751bc97)
 
