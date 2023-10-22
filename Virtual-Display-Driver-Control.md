@@ -9,7 +9,7 @@ On the first start there will be no monitors in the list. You can click the "+" 
 
 Lastly is the save button. This saves the current configuration for the app and driver. You do not need to click this as all settings are auto saved when you close the app, but you can if you want.
 
-![1](https://github.com/MolotovCherry/virtual-display-rs/assets/13651622/1b347f2a-822e-4327-8dba-0752350d4a75)
+![image](https://github.com/MolotovCherry/virtual-display-rs/assets/13651622/c4c9bb99-d351-4dce-aedf-5995863eab13)
 
 After clicking "+" and adding the monitor, you will see this displayed. It is yellow with a warning symbol because the monitor isn't configured yet. You can also click the red "-" button to delete the monitor. Warning: If the monitor was enabled on the system, then deleting it will disconnect it.
 
