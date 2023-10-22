@@ -5,8 +5,6 @@ When opening up the app for the first time, you will see a main window like this
 
 At the very top you see the "enabled" toggle switch. This allows you to globally enable/disable all monitors quickly.
 
-Below that is the port field. This is the port that the driver is listening for the client on. If you change this, you need to manually restart your driver for it to listen on the new port (either reboot, or disable/enable the driver device).
-
 On the first start there will be no monitors in the list. You can click the "+" button to add a new one.
 
 Lastly is the save button. This saves the current configuration for the app and driver. You do not need to click this as all settings are auto saved when you close the app, but you can if you want.
@@ -42,7 +40,6 @@ Type in your desired resolution and refresh rate, then click "+" button to add i
 # Summary
 
 - All settings made in the app are persisted for the app and driver config
-- If you change the port, a manual driver restart is required for it to listen on the new port
 
 Disabling/enabling monitors:
 - In the main window, click the switch at the top to disable all monitors, or the switch beside an individual monitor to disable only that one
